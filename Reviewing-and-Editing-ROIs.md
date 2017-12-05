@@ -8,9 +8,12 @@ Use the Review->Review ROIs option (after loading a processed file) to review th
 
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review2.png)
 
-The interface allows you for multiple functions including:
+The interface allows you for multiple operations on single neuron ROIs including:
 
 - selection of two neurons (active-blue, and previous-red) for trace comparison 
 - scrolling through neurons sequentially (using next/previous neuron)
 - deleting individual neurons (delete button)
-- 
+
+In cases where a neuron ROI is accidentally deleted, or missed by the algorithms, an "add-neuron" option allows for the manual addition of an ROI (note: currently only a circular ROI can be added).
+
+![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review3.png)
