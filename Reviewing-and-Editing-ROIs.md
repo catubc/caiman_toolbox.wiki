@@ -1,13 +1,19 @@
 ## Reviewing and cleaning up neurons
 
 After completion of CaImAn algorithms, the toolbox will automatically save a file with the processed data (*_processed.npz).
-
+<br>
+<br>
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review1.png)
-
+<br>
+<br>
+<br>
 Use the Review->Review ROIs option (after loading a processed file) to review the output of the CNMF algorithms.
-
+<br>
+<br>
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review2.png)
-
+<br>
+<br>
+<br>
 ### Editing Neurons
 
 The interface allows you for multiple operations on single neuron ROIs including: 
