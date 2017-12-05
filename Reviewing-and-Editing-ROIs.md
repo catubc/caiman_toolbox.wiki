@@ -9,7 +9,7 @@ Use the Review->Review ROIs option (after loading a processed file) to review th
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review2.png)
 
 The interface allows you for multiple operations on single neuron ROIs including: 
-<img align="right" width="100" height="250" src="https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review3.png">
+<img align="right" width="80" height="200" src="https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review3.png">
 
 - selection of two neurons (active-blue, and previous-red) for trace comparison 
 - scrolling through neurons sequentially (using next/previous neuron)
