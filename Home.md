@@ -6,5 +6,5 @@ This toolbox is currently under development but is stable and has been used for 
 
 A brief walkthrough video is available on <a href="https://www.youtube.com/watch?v=K2SAqQdRTtU" target="_blank">Youtube</a> which shows some of the available capabilities of the toolbox.
 
-We welcome any feedback - especially on additional and required features for greater use and flexibility.
+We welcome any feedback - especially on additional features which will support greater use and flexibility.
 
