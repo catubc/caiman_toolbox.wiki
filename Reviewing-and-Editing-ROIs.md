@@ -27,4 +27,4 @@ The imaging movies are scrolable via the frame bar at the bottom of the screen a
 
 It is possible to save progress during the reviewing process and reload the progress at a later time (even after closing the toolbox). Once the editing process is complete, the Export-Data button will save a file for later editing and processing (see Reviewing Spikes).
 
-<img align="right" width="80" height="200" src="/home/cat/code/caiman_toolbox/documentation/pics/roi_review4.png">
+<img align="right" width="80" height="200" src="https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/roi_review4.png">
