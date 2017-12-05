@@ -3,8 +3,9 @@
 The final step in data processing involves extracting events/spikes/bursts from the calcium activity data. This is achieved using CaImAn deconvolution algorithms (e.g. foopsi).
 
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/spike_review1.png)
-\\
-\\
+<br>
+<br>
+<br>
 Once a ROI file has been exported (see Reviewing ROIs page), it can be loaded using the Review->Review-Spikes menu. An event-detection threshold can be set and the deconvolution algorithms can be run. The rasters for all detected neurons can be viewed using the View-all-rasters button.
 
 ![](https://github.com/catubc/caiman_toolbox/blob/master/documentation/pics/spike_review2.png)
